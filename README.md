@@ -59,28 +59,8 @@
 
 ### 📈 Skill Proficiency
 
-**Backend**
-
-<p>
-  <img src="https://img.shields.io/badge/Laravel-100%25-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-100%25-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-80%25-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-</p>
-
-**Frontend**
-
-<p>
-  <img src="https://img.shields.io/badge/HTML-60%25-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS-60%25-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-70%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Bootstrap-70%25-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
-</p>
-
-**Security**
-
-<p>
-  <img src="https://img.shields.io/badge/OWASP%20Top%2010-65%25-000000?style=for-the-badge&logo=owasp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Burp%20Suite-60%25-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
+<p align="center">
+  <img src="./skills.svg" alt="Skill Proficiency" />
 </p>
 
 ---
