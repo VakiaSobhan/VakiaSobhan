@@ -5,11 +5,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF2D20&center=true&vCenter=true&width=600&lines=Building+robust+APIs+with+Laravel;Securing+applications+one+line+at+a+time;PHP+%7C+MySQL+%7C+JavaScript+%7C+OWASP" alt="Typing SVG" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=VakiaSobhan&label=Profile%20Views&color=FF2D20&style=flat" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/VakiaSobhan?label=Followers&style=flat&color=FF2D20" alt="Followers"/>
-</p>
-
 ---
 
 ### 🚀 About Me
